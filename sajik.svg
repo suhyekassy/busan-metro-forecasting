@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 946 516" width="946" height="516" role="img" aria-labelledby="title desc">
+<title id="title">Evening boardings at Sajik Station</title>
+<desc id="desc">Average boardings by hour on scheduled home game days from October 2025 to September 2026. The 21:00 peak averages 1,612 boardings against 1,188 predicted by XGBoost and 760 by the four-week average.</desc>
+<rect width="946" height="516" fill="#fcfaf5"/>
+<g font-family="Arial, sans-serif" fill="#112f49">
+<text x="34" y="48" font-size="30" font-weight="700">Evening boardings at Sajik Station</text>
+<text x="35" y="80" font-size="19" fill="#455968">Average by hour on scheduled home game days, October 2025 to September 2026</text>
+<g transform="translate(35 118)"><path d="M0 0h43" stroke="#112f49" stroke-width="4" /><text x="56" y="7" font-size="20" font-weight="bold" fill="#112f49">Actual</text></g>
+<g transform="translate(192 118)"><path d="M0 0h43" stroke="#cb481f" stroke-width="4" /><text x="56" y="7" font-size="20" font-weight="bold" fill="#cb481f">XGBoost F5</text></g>
+<g transform="translate(405 118)"><path d="M0 0h43" stroke="#617881" stroke-width="4" stroke-dasharray="9 6"/><text x="56" y="7" font-size="20" font-weight="bold" fill="#617881">Four-week mean</text></g>
+<rect x="656" y="153" width="56" height="297" fill="#f8ead6"/>
+<path d="M90 450H882" stroke="#ccd4d2"/><text x="76" y="457" text-anchor="end" font-size="19" fill="#455968">0</text>
+<path d="M90 383H882" stroke="#ccd4d2"/><text x="76" y="390" text-anchor="end" font-size="19" fill="#455968">400</text>
+<path d="M90 316H882" stroke="#ccd4d2"/><text x="76" y="323" text-anchor="end" font-size="19" fill="#455968">800</text>
+<path d="M90 249H882" stroke="#ccd4d2"/><text x="76" y="256" text-anchor="end" font-size="19" fill="#455968">1,200</text>
+<path d="M90 182H882" stroke="#ccd4d2"/><text x="76" y="189" text-anchor="end" font-size="19" fill="#455968">1,600</text>
+<text x="90" y="485" text-anchor="middle" font-size="19" >15:00</text>
+<text x="189" y="485" text-anchor="middle" font-size="19" >16:00</text>
+<text x="288" y="485" text-anchor="middle" font-size="19" >17:00</text>
+<text x="387" y="485" text-anchor="middle" font-size="19" >18:00</text>
+<text x="486" y="485" text-anchor="middle" font-size="19" >19:00</text>
+<text x="585" y="485" text-anchor="middle" font-size="19" >20:00</text>
+<text x="684" y="485" text-anchor="middle" font-size="19" font-weight="bold">21:00</text>
+<text x="783" y="485" text-anchor="middle" font-size="19" >22:00</text>
+<text x="882" y="485" text-anchor="middle" font-size="19" >23:00</text>
+<g stroke="#617881" fill="none"><polyline points="90,387 189,371 288,361 387,376 486,401 585,385 684,323 783,363 882,420" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<circle cx="90" cy="387" r="4" stroke-width="3" fill="#fff"/><circle cx="189" cy="371" r="4" stroke-width="3" fill="#fff"/><circle cx="288" cy="361" r="4" stroke-width="3" fill="#fff"/><circle cx="387" cy="376" r="4" stroke-width="3" fill="#fff"/><circle cx="486" cy="401" r="4" stroke-width="3" fill="#fff"/><circle cx="585" cy="385" r="4" stroke-width="3" fill="#fff"/><circle cx="684" cy="323" r="6" stroke-width="3" fill="#fff"/><circle cx="783" cy="363" r="4" stroke-width="3" fill="#fff"/><circle cx="882" cy="420" r="4" stroke-width="3" fill="#fff"/></g>
+<text x="701" y="320" font-size="21" font-weight="700" stroke="#fcfaf5" stroke-width="5" paint-order="stroke" fill="#617881">760</text>
+<g stroke="#cb481f" fill="none"><polyline points="90,388 189,374 288,358 387,367 486,385 585,349 684,251 783,290 882,397" stroke-width="4.7" stroke-linejoin="round" />
+<circle cx="90" cy="388" r="4" stroke-width="3" fill="#fff"/><circle cx="189" cy="374" r="4" stroke-width="3" fill="#fff"/><circle cx="288" cy="358" r="4" stroke-width="3" fill="#fff"/><circle cx="387" cy="367" r="4" stroke-width="3" fill="#fff"/><circle cx="486" cy="385" r="4" stroke-width="3" fill="#fff"/><circle cx="585" cy="349" r="4" stroke-width="3" fill="#fff"/><circle cx="684" cy="251" r="6" stroke-width="3" fill="#fff"/><circle cx="783" cy="290" r="4" stroke-width="3" fill="#fff"/><circle cx="882" cy="397" r="4" stroke-width="3" fill="#fff"/></g>
+<text x="772" y="240" font-size="21" font-weight="700" stroke="#fcfaf5" stroke-width="5" paint-order="stroke" fill="#cb481f">1,188</text>
+<g stroke="#112f49" fill="none"><polyline points="90,388 189,373 288,336 387,368 486,389 585,325 684,180 783,278 882,408" stroke-width="4.7" stroke-linejoin="round" />
+<circle cx="90" cy="388" r="4" stroke-width="3" fill="#fff"/><circle cx="189" cy="373" r="4" stroke-width="3" fill="#fff"/><circle cx="288" cy="336" r="4" stroke-width="3" fill="#fff"/><circle cx="387" cy="368" r="4" stroke-width="3" fill="#fff"/><circle cx="486" cy="389" r="4" stroke-width="3" fill="#fff"/><circle cx="585" cy="325" r="4" stroke-width="3" fill="#fff"/><circle cx="684" cy="180" r="6" stroke-width="3" fill="#fff"/><circle cx="783" cy="278" r="4" stroke-width="3" fill="#fff"/><circle cx="882" cy="408" r="4" stroke-width="3" fill="#fff"/></g>
+<text x="701" y="177" font-size="21" font-weight="700" stroke="#fcfaf5" stroke-width="5" paint-order="stroke" fill="#112f49">1,612</text>
+</g></svg>
