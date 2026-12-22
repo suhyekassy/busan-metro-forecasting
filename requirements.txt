@@ -1,0 +1,10 @@
+# Python 3.13.2 (Windows 11, Intel i5-1340P, RAM 16GB)에서 실행 확인
+pandas==3.1.1
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+matplotlib==3.11.2
+pyarrow==26.0.1
+openpyxl==3.1.5
+ipykernel==7.4.0
